@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 import triage
+import web
 
 DATA = json.loads((ROOT / "data" / "client-inbox.json").read_text(encoding="utf-8"))
 TICKETS = {ticket["ticket"]: ticket for ticket in DATA["open_tickets_export"]["tickets"]}
@@ -75,6 +76,19 @@ class WholeInbox(unittest.TestCase):
 
     def test_id_number_is_hidden(self):
         self.assertIn("Aadhaar no [ID number hidden].", ROWS["m08"]["message"])
+
+
+class WebPage(unittest.TestCase):
+    def test_page_shows_every_email_but_no_phone_or_id_number(self):
+        page = web.build_page(QUEUE)
+        for email_id in ROWS:
+            self.assertEqual(page.count(f"<h3>{email_id}:"), 1, email_id)
+        self.assertNotIn("90000 11223", page)   # m03
+        self.assertNotIn("4521 8890 1234", page)  # m08
+
+    def test_text_in_an_email_cannot_run_as_code_on_the_page(self):
+        page = web.build_page([{**QUEUE[0], "message": "<script>alert(1)</script>"}])
+        self.assertNotIn("<script>", page)
 
 
 class TeamDecisions(unittest.TestCase):

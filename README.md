@@ -7,9 +7,10 @@ Sorts one day of Kelvin Home Appliances' support emails into a queue for the thr
 ```
 python3 src/triage.py
 python3 tests/test_triage.py
+python3 src/web.py
 ```
 
-The first command sorts the inbox and the second runs the tests. It needs Python 3 (tested on 3.9) and nothing else. There is no model and no API key.
+The first command sorts the inbox and the second runs the tests. The third shows the queue as a read-only page at http://localhost:8000, with phone and ID numbers hidden. It needs Python 3 (tested on 3.9) and nothing else. There is no model and no API key.
 
 ## What I built
 
