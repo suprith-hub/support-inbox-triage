@@ -2,6 +2,8 @@
 
 Sorts one day of Kelvin Home Appliances' support emails into a queue for the three people who answer them, and drafts replies to the simple ones. Nothing is sent. A person approves every reply.
 
+Live page: https://suprith-hub.github.io/support-inbox-triage/
+
 ## Run it
 
 ```
@@ -10,7 +12,7 @@ python3 tests/test_triage.py
 python3 src/web.py
 ```
 
-The first command sorts the inbox and the second runs the tests. The third shows the queue as a read-only page at http://localhost:8000, with phone and ID numbers hidden. It needs Python 3 (tested on 3.9) and nothing else. There is no model and no API key.
+The first command sorts the inbox and the second runs the tests. The third writes the queue as a read-only page, [docs/index.html](docs/index.html), with phone and ID numbers hidden. It needs Python 3 (tested on 3.9) and nothing else. There is no model and no API key.
 
 ## What I built
 

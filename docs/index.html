@@ -1,0 +1,122 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Support inbox triage</title><style>
+body { font: 16px/1.5 system-ui, sans-serif; max-width: 760px; margin: auto; padding: 24px 16px;
+       color: #1d2530; background: #f6f7f9; }
+article { background: white; border: 1px solid #d9dee5; border-radius: 8px; padding: 4px 16px;
+          margin: 12px 0; overflow-wrap: anywhere; }
+h2 { margin-top: 36px; }
+h3 { font-size: 1rem; }
+.draft { background: #eaf5ee; padding: 10px; border-radius: 6px; }
+</style></head><body>
+<h1>Support inbox triage</h1>
+<p>A take-home demo that sorts 24 sample emails. This page is read-only. Nothing is sent, and a person approves every reply.</p>
+<h2>Urgent (7)</h2>
+<article><h3>m01: Where is my technician?</h3>
+<p>My AC service was booked for today between 10 and 1. Nobody has called. Ticket SR-40112. Please tell me when he will come.</p>
+<p><b>Why it is here:</b> The visit is today or overdue. Get an arrival time and call the customer. Same ticket as m07 and m15, so reply once.</p>
+</article>
+<article><h3>m03: washing machine leaking AGAIN</h3>
+<p>This is the third visit. Third. The technician replaced the same pipe twice and it is leaking again. If this is not fixed this week I am going to the consumer forum. SR-39877. Call me on [phone number hidden].</p>
+<p><b>Why it is here:</b> Threatens to take this further. A senior person should call.</p>
+</article>
+<article><h3>m07: Re: Where is my technician?</h3>
+<p>Following up on my earlier mail. Still nobody. SR-40112. It is 9:40 now.</p>
+<p><b>Why it is here:</b> The visit is today or overdue. Get an arrival time and call the customer. Same ticket as m01 and m15, so reply once.</p>
+</article>
+<article><h3>m11: Burning smell from the microwave</h3>
+<p>The microwave started smelling of burning plastic while heating milk and the display went off. I have unplugged it. Is it safe to use? Do I need a technician? Model KMW-25, bought in October.</p>
+<p><b>Why it is here:</b> Possible safety risk. Call the customer now.</p>
+</article>
+<article><h3>m13: Cancel my service request</h3>
+<p>Please cancel SR-40126, I got it fixed locally.</p>
+<p><b>Why it is here:</b> Wants to cancel or move a visit. Change it before a technician goes out.</p>
+</article>
+<article><h3>m15: Re: Re: Where is my technician?</h3>
+<p>Third mail. SR-40112. I took the day off for this. Very disappointed.</p>
+<p><b>Why it is here:</b> The visit is today or overdue. Get an arrival time and call the customer. Same ticket as m01 and m07, so reply once.</p>
+</article>
+<article><h3>m20: Wrong technician behaviour</h3>
+<p>The technician who came yesterday for SR-40093 was rude to my mother and asked for ₹500 extra in cash &#x27;for parts&#x27;. Is this your policy?</p>
+<p><b>Why it is here:</b> Complaint about how a technician behaved or asked for money.</p>
+</article>
+<h2>Approve draft (7)</h2>
+<article><h3>m05: Status of my service request</h3>
+<p>Hi, could you share the status of SR-40087? Thanks.</p>
+<p><b>Why it is here:</b> Before sending, check that the sender owns this ticket and that the slot has not changed since the export.</p>
+<p class='draft'><b>Draft reply:</b> Hello, your Split AC service (SR-40087) is booked for Saturday 12 December, between 14:00 and 17:00. Regards, Kelvin Home Appliances Customer Support</p>
+</article>
+<article><h3>m09: When will my service happen</h3>
+<p>Ticket SR-40155. Please confirm the date.</p>
+<p><b>Why it is here:</b> Before sending, check that the sender owns this ticket and that the slot has not changed since the export.</p>
+<p class='draft'><b>Draft reply:</b> Hello, your Dishwasher service (SR-40155) is booked for Tuesday 15 December, between 10:00 and 13:00. Regards, Kelvin Home Appliances Customer Support</p>
+</article>
+<article><h3>m12: Service request status</h3>
+<p>Can you tell me when SR-40099 is scheduled? I need to take leave from work.</p>
+<p><b>Why it is here:</b> Before sending, check that the sender owns this ticket and that the slot has not changed since the export. Same ticket as m22, so reply once.</p>
+<p class='draft'><b>Draft reply:</b> Hello, your Refrigerator service (SR-40099) is booked for Saturday 12 December, between 10:00 and 13:00. Regards, Kelvin Home Appliances Customer Support</p>
+</article>
+<article><h3>m17: Technician visit</h3>
+<p>My service SR-40144 - is it confirmed for tomorrow?</p>
+<p><b>Why it is here:</b> Before sending, check that the sender owns this ticket and that the slot has not changed since the export.</p>
+<p class='draft'><b>Draft reply:</b> Hello, your Split AC service (SR-40144) is booked for Saturday 12 December, between 14:00 and 17:00. Regards, Kelvin Home Appliances Customer Support</p>
+</article>
+<article><h3>m19: Status</h3>
+<p>Hi, SR-40118, any update?</p>
+<p><b>Why it is here:</b> Before sending, check that the sender owns this ticket and that the slot has not changed since the export.</p>
+<p class='draft'><b>Draft reply:</b> Hello, your Water purifier service (SR-40118) is booked for Sunday 13 December, between 10:00 and 13:00. Regards, Kelvin Home Appliances Customer Support</p>
+</article>
+<article><h3>m22: Status please</h3>
+<p>SR-40099 again. Is it tomorrow or not?</p>
+<p><b>Why it is here:</b> Before sending, check that the sender owns this ticket and that the slot has not changed since the export. Same ticket as m12, so reply once.</p>
+<p class='draft'><b>Draft reply:</b> Hello, your Refrigerator service (SR-40099) is booked for Saturday 12 December, between 10:00 and 13:00. Regards, Kelvin Home Appliances Customer Support</p>
+</article>
+<article><h3>m24: service request</h3>
+<p>sr 40133 kab hoga please batao</p>
+<p><b>Why it is here:</b> Before sending, check that the sender owns this ticket and that the slot has not changed since the export.</p>
+<p class='draft'><b>Draft reply:</b> Hello, your Microwave service (SR-40133) is booked for Monday 14 December, between 14:00 and 17:00. Regards, Kelvin Home Appliances Customer Support</p>
+</article>
+<h2>Needs a person (8)</h2>
+<article><h3>m02: Refund</h3>
+<p>I returned the mixer grinder on 2 December, courier picked it up. Still no refund. Order KH-77821.</p>
+<p><b>Why it is here:</b> Refund question. The export has no orders or refunds, so check the order system.</p>
+</article>
+<article><h3>m04: technician kab aayega</h3>
+<p>Bhaiya mera fridge repair ka ticket SR-40130 hai, technician kab aayega? Kal se wait kar rahe hain.</p>
+<p><b>Why it is here:</b> The ticket is &#x27;unassigned&#x27;, so there is no visit date to give.</p>
+</article>
+<article><h3>m08: Warranty claim documents</h3>
+<p>Attaching my Aadhaar for the warranty claim as your technician asked. Aadhaar no [ID number hidden]. Ticket SR-40141. Invoice also attached.</p>
+<p><b>Why it is here:</b> Contains an ID number, hidden here. Do not copy it into a reply or another tool.</p>
+</article>
+<article><h3>m10: Status</h3>
+<p>SR-40102 status please</p>
+<p><b>Why it is here:</b> The ticket is &#x27;awaiting_part&#x27;, so there is no visit date to give.</p>
+</article>
+<article><h3>m14: Status update needed</h3>
+<p>SR-4011 status please, booked on Monday.</p>
+<p><b>Why it is here:</b> SR-4011 is not in the export. Look it up or ask the customer for the full number. Do not guess a similar one.</p>
+</article>
+<article><h3>m18: Refund status KH-77960</h3>
+<p>Returned the air fryer last week. When will I get my money back?</p>
+<p><b>Why it is here:</b> Refund question. The export has no orders or refunds, so check the order system.</p>
+</article>
+<article><h3>m21: Service date?</h3>
+<p>Ticket SR-40160, when is the visit?</p>
+<p><b>Why it is here:</b> SR-40160 is not in the export. Look it up or ask the customer for the full number. Do not guess a similar one.</p>
+</article>
+<article><h3>m23: Geyser installation</h3>
+<p>I want to book installation for a new geyser I bought from Amazon. How do I do that?</p>
+<p><b>Why it is here:</b> No single ticket number, so there is nothing certain to look up.</p>
+</article>
+<h2>Not a customer (2)</h2>
+<article><h3>m06: Invoice 2291 – payment reminder</h3>
+<p>Dear team, this is a reminder that invoice 2291 for compressor spares (Lot 14) is overdue by 21 days. Kindly arrange payment. Regards, Accounts, Sharma Cooling Components Pvt Ltd.</p>
+<p><b>Why it is here:</b> Looks like a supplier or a salesperson. Pass invoices to accounts.</p>
+</article>
+<article><h3>m16: Partnership</h3>
+<p>Hi, we run an AI customer support platform used by 200+ brands. Would love 15 minutes to show you how we can cut your ticket volume by 60%.</p>
+<p><b>Why it is here:</b> Looks like a supplier or a salesperson. Pass invoices to accounts.</p>
+</article>
+</body></html>

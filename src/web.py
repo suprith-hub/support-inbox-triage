@@ -1,14 +1,14 @@
-"""Show the review queue as a read-only web page. It sends nothing and saves nothing.
+"""Write the review queue as a read-only web page, docs/index.html. It sends nothing.
 
-Run it:  python3 src/web.py   then open http://localhost:8000
+GitHub Pages publishes the docs folder. Run it:  python3 src/web.py
 """
 import json
-import os
 import re
 from html import escape
-from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 import triage
+
+PAGE_FILE = triage.ROOT / "docs" / "index.html"
 
 # Ten digits, often written 5-5, with or without +91. The page is public, so these are hidden.
 PHONE_NUMBER = r"(\+91[ -]*)?\b\d{5}[ -]*\d{5}\b"
@@ -53,21 +53,8 @@ def build_page(rows):
     return "\n".join(parts)
 
 
-class Handler(BaseHTTPRequestHandler):
-    def do_GET(self):
-        """Answer the home page only, so no file in the project can be downloaded."""
-        found = self.path.split("?")[0] == "/"
-        body = PAGE if found else b"Not found"
-        self.send_response(200 if found else 404)
-        self.send_header("Content-Type", "text/html; charset=utf-8")
-        self.send_header("Content-Length", str(len(body)))
-        self.end_headers()
-        self.wfile.write(body)
-
-
 if __name__ == "__main__":
     data = json.loads(triage.INBOX_FILE.read_text(encoding="utf-8"))
-    PAGE = build_page(triage.build_queue(data)).encode("utf-8")
-    port = int(os.environ.get("PORT", 8000))  # Railway chooses the port
-    print(f"Open http://localhost:{port}", flush=True)
-    ThreadingHTTPServer(("0.0.0.0", port), Handler).serve_forever()
+    PAGE_FILE.parent.mkdir(exist_ok=True)
+    PAGE_FILE.write_text(build_page(triage.build_queue(data)), encoding="utf-8")
+    print(f"Wrote {PAGE_FILE.relative_to(triage.ROOT)}. Open it in a browser.")
