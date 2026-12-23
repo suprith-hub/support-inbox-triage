@@ -1,0 +1,14 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# tool leftovers
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.pytest_cache/
+.DS_Store
